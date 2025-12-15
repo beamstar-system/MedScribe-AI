@@ -1,0 +1,7 @@
+{
+  "name": "MedScribe AI",
+  "description": "Professional medical transcription and analysis tool powered by Gemini 2.5 Flash. Record dictations or upload audio to generate accurate transcripts, SOAP notes, and patient summaries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
